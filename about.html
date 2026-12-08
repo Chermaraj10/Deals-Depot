@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Deal Depot</title>
+    <link rel="stylesheet" href="./cart.css">
+    <link rel="icon" type="image/x-icon" href="./img/logoprgt.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <header class="head1">
+        <a href="./foryou.html" class="logo">
+            <img src="./img/logoprgt.png" class="deal" alt="Deal Depot">Deal Depot
+        </a>
+        <p class="top">
+            <i class="fa-solid fa-location-dot"></i> Deliver to: <span class="blue">Chennai - 600015</span>
+        </p>
+        <div class="nav-actions">
+            <a href="./foryou.html" class="nav-btn">Continue Shopping</a>
+            <a href="./signup.html" class="nav-btn"><i class="fa-regular fa-circle-user"></i> Login</a>
+        </div>
+    </header>
+
+    <main class="cart-container">
+        <!-- Left: Cart Items -->
+        <div class="cart-left">
+            <div class="cart-header">
+                <h2>My Shopping Cart</h2>
+                <span class="item-count-badge">3 Items</span>
+            </div>
+
+            <div class="cart-item">
+                <img src="./img/sugg/gf70e,png.webp" class="cart-img" alt="Samsung Galaxy F70e 5G">
+                <div class="item-details">
+                    <h3>Samsung Galaxy F70e 5G</h3>
+                    <p class="item-seller">Seller: Deal Depot Retail • 7 Days Replacement</p>
+                    <div class="item-price-row">
+                        <span class="current-price">₹20,499</span>
+                        <span class="old-price">₹22,999</span>
+                        <span class="deal-tag">Hot Deal</span>
+                    </div>
+                </div>
+                <div class="item-controls">
+                    <div class="qty-box">
+                        <button type="button" class="qty-btn">−</button>
+                        <span class="qty-val">1</span>
+                        <button type="button" class="qty-btn">+</button>
+                    </div>
+                    <button type="button" class="remove-btn">
+                        <i class="fa-regular fa-trash-can"></i> Remove
+                    </button>
+                </div>
+            </div>
+
+            <div class="cart-item">
+                <img src="./img/items/helmet.jpg" class="cart-img" alt="Axor Helmet">
+                <div class="item-details">
+                    <h3>Axor Helmet</h3>
+                    <p class="item-seller">Seller: AutoGear Hub • Free Delivery</p>
+                    <div class="item-price-row">
+                        <span class="current-price">₹4,499</span>
+                        <span class="old-price">₹6,999</span>
+                        <span class="deal-tag">Hot Deal</span>
+                    </div>
+                </div>
+                <div class="item-controls">
+                    <div class="qty-box">
+                        <button type="button" class="qty-btn">−</button>
+                        <span class="qty-val">1</span>
+                        <button type="button" class="qty-btn">+</button>
+                    </div>
+                    <button type="button" class="remove-btn">
+                        <i class="fa-regular fa-trash-can"></i> Remove
+                    </button>
+                </div>
+            </div>
+
+            <div class="cart-item">
+                <img src="./img/dress/dres (1).webp" class="cart-img" alt="Polo T-shirt">
+                <div class="item-details">
+                    <h3>Polo T-shirt</h3>
+                    <p class="item-seller">Seller: Deal Depot Fashion • Size: L</p>
+                    <div class="item-price-row">
+                        <span class="current-price">₹1,499</span>
+                        <span class="old-price">₹1,699</span>
+                        <span class="deal-tag">Hot Deal</span>
+                    </div>
+                </div>
+                <div class="item-controls">
+                    <div class="qty-box">
+                        <button type="button" class="qty-btn">−</button>
+                        <span class="qty-val">1</span>
+                        <button type="button" class="qty-btn">+</button>
+                    </div>
+                    <button type="button" class="remove-btn">
+                        <i class="fa-regular fa-trash-can"></i> Remove
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Price Summary -->
+        <aside class="price-card">
+            <h3>Price Details</h3>
+
+            <div class="coupon-box">
+                <input type="text" placeholder="Enter Coupon Code">
+                <button type="button">APPLY</button>
+            </div>
+
+            <div class="price-row">
+                <span>Price (3 items)</span>
+                <span>₹31,697</span>
+            </div>
+            <div class="price-row">
+                <span>Product Discount</span>
+                <span class="green-text">− ₹5,200</span>
+            </div>
+            <div class="price-row">
+                <span>Delivery Charges</span>
+                <span class="green-text">FREE</span>
+            </div>
+
+            <div class="total-row">
+                <span>Total Amount</span>
+                <span>₹26,497</span>
+            </div>
+
+            <div class="savings-banner">
+                You will save ₹5,200 on this order
+            </div>
+
+            <a href="./order.html" class="checkout-btn">
+                Place Order <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </aside>
+    </main>
+
+    <div class="under">
+        <span><i class="fa-solid fa-shield-halved sp"></i>Safe and Secure Payments</span>
+        <span><i class="fa-solid fa-rotate-left sp"></i>Easy Returns</span>
+        <span><i class="fa-regular fa-copyright sp"></i>2026-2027 dealdepot.com</span>
+    </div>
+</body>
+</html>

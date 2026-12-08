@@ -1,0 +1,180 @@
+*{margin:0px;
+    padding : 0px;
+     box-sizing: border-box;
+    cursor: pointer;
+    font-family: sans-serif;
+}
+
+
+
+body{
+    width :100%;
+    height : 100vh;
+    background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%);
+
+    overflow: hidden;
+}
+
+header{
+    display : flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    color: white;
+    animation: header 1s ease-in-out;
+    /* background-color: aqua; */
+   } 
+
+   @keyframes header{
+    0%{
+    transform: translateY(-100%);
+    }
+   
+    }
+
+nav li{
+    display : inline-block;
+    margin: 10px 20px;
+    /* font-weight:550; */
+  }
+
+  /* content */
+  .overall{
+    width:100%;
+    display : flex;
+}
+
+
+.content{
+    width:50%;
+    /* flex:1; */
+    margin-top: 8%;
+    margin-left: 5%;
+    color:white;
+    overflow: hidden;
+    animation: content 2s ease-in-out;
+    }
+
+    @keyframes content {
+        0%{
+            /* opacity: 0; */
+            transform: translateX(100%);}
+            
+        }
+    .content h1{
+        font-size : 80px;
+        margin-bottom: 1%;
+        letter-spacing: 8px;
+        }
+    
+    .content h3{
+        font-size: 25px;
+        margin-bottom: 3%;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+    
+    span{
+        color : orange;
+    }
+    
+    .content p{
+        font-size: 20px;
+        margin-bottom: 3%;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+    
+    
+    button{
+        padding : 15px 30px;
+        background-color: transparent;
+        color: white;
+        font-size: 17px;
+        border-radius: 10px;
+    }
+    
+    button:hover{
+        background-color: rgb(18, 5, 95);
+    }
+
+
+    a{
+        text-decoration: none;
+        color: aliceblue;
+        /* font-size: 30px; */
+        /* border: 1px solid black ; */
+    }
+
+    .one{
+         text-decoration: none;
+        color: black;
+        font-size: 30px;
+        border: 1px solid black ;
+        background-color: rgb(209, 80, 144);
+        padding: 10px;
+        border-radius: 10px;
+
+    }
+    /* images */
+    .images{
+        width:50%;
+        /* flex:1; */
+        /* margin-top: 2%; */
+        z-index: -1;
+        /* background-color: blue; */
+        
+    }
+    
+    img{
+        width :640px;
+        animation: car 4s ease-in-out;
+       
+    }
+
+    @keyframes car {
+        0%{
+            transform: translateX(-100%);
+        }
+       
+        100%{
+            transform: translateX(280%);
+        }
+    
+    }
+    
+@media (min-width:576px) and (max-width:1200px) {
+        .content{
+            width: 100%;
+            text-align : center;
+        }
+    
+        .images{
+            width:100%;
+            position: absolute;
+            bottom :-5%; 
+            display: flex;
+            justify-content: center;
+        }
+        img{
+            width:420px;
+        }
+    }
+    
+@media (max-width:575.99px) {
+
+        .content{
+            width: 100%;
+            text-align : center;
+        }
+        
+        .images{
+            width:100%;
+            position: absolute;
+            bottom:-10%;
+            display: flex;
+            justify-content: center;
+        }
+        img{
+            width:480px;
+        }
+
+        
+    }

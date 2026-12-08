@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Signup - Deal Depot</title>
+    <link rel="stylesheet" href="./signup.css">
+    <link rel="icon" type="image/x-icon" href="./img/logoprgt.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <header class="head1">
+        <a href="./foryou.html" class="logo">
+            <img src="./img/logoprgt.png" class="deal" alt="Deal Depot">Deal Depot
+        </a>
+        <a href="./foryou.html" class="back-home">
+            <i class="fa-solid fa-arrow-left"></i> Back to Shop
+        </a>
+    </header>
+
+    <main class="wrapper">
+        <div class="auth-card">
+            <div class="auth-left">
+                <div>
+                    <span class="auth-badge">DEAL DEPOT MEMBER</span>
+                    <h1>Welcome to Deal Depot!</h1>
+                    <p>Get access to your Orders, Wishlist, Super Cash rewards, and personalized Value 365 deals.</p>
+                </div>
+
+                <div class="auth-perks">
+                    <div class="perk-item">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span>Instant Coupon Offers & Hot Deals</span>
+                    </div>
+                    <div class="perk-item">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <span>Fast Doorstep Delivery Tracking</span>
+                    </div>
+                    <div class="perk-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>100% Secure D Pay & Card Checkout</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="auth-right">
+                <input type="radio" name="auth-mode" id="tab-login" class="auth-radio" checked>
+                <input type="radio" name="auth-mode" id="tab-signup" class="auth-radio">
+
+                <div class="auth-tabs">
+                    <label for="tab-login" class="tab-btn">Login</label>
+                    <label for="tab-signup" class="tab-btn">Create Account</label>
+                </div>
+
+                <!-- Login Form -->
+                <form class="auth-form login-form" action="./foryou.html">
+                    <div class="input-group">
+                        <label>Email or Mobile Number</label>
+                        <div class="input-box">
+                            <i class="fa-regular fa-envelope"></i>
+                            <input type="text" placeholder="Enter email or 10-digit mobile number" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Password</label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" placeholder="Enter your password" required>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label><input type="checkbox"> Remember me</label>
+                        <a href="#">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Login to Deal Depot</button>
+                    <p class="terms-note">By continuing, you agree to Deal Depot's <span>Terms of Use</span> and <span>Privacy Policy</span>.</p>
+                </form>
+
+                <!-- Signup Form -->
+                <form class="auth-form signup-form" action="./foryou.html">
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <div class="input-box">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" placeholder="Enter your full name" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Mobile Number</label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-phone"></i>
+                            <input type="tel" placeholder="Enter 10-digit mobile number" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <div class="input-box">
+                            <i class="fa-regular fa-envelope"></i>
+                            <input type="email" placeholder="Enter your email address" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Create Password</label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" placeholder="Minimum 6 characters" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Sign Up & Start Shopping</button>
+                    <p class="terms-note">Already have an account? <label for="tab-login" class="switch-link">Login here</label></p>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <div class="under">
+        <span><i class="fa-solid fa-store sp"></i>become a seller</span>
+        <span><i class="fa-solid fa-gift sp"></i>Gift card</span>
+        <span><i class="fa-regular fa-circle-question sp"></i>Help Center</span>
+        <span><i class="fa-regular fa-copyright sp"></i>2026-2027 dealdepot.com</span>
+    </div>
+</body>
+</html>
